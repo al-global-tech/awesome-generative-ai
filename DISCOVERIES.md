@@ -27,6 +27,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 ### Models
 
 - [SambaNova](https://sambanova.ai/) - Full stack generative AI platform, from chip to model, designed for enterprise and government entities and powered by a dataflow architecture.
+- [MartLLM](https://martllm.com) - An API marketplace for text, image, video and audio models: one OpenAI-compatible key, each request billed at the seller offer that serves it.
 
 ### Chatbots
 
